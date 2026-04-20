@@ -17,19 +17,19 @@
           <el-icon><HomeFilled /></el-icon>
           <span>仪表盘</span>
         </el-menu-item>
-        <el-menu-item index="/single-analysis">
+        <el-menu-item index="/dashboard/single-analysis">
           <el-icon><Edit /></el-icon>
           <span>单文本分析</span>
         </el-menu-item>
-        <el-menu-item index="/batch-analysis">
+        <el-menu-item index="/dashboard/batch-analysis">
           <el-icon><Upload /></el-icon>
           <span>批量分析</span>
         </el-menu-item>
-        <el-menu-item index="/history">
+        <el-menu-item index="/dashboard/history">
           <el-icon><Document /></el-icon>
           <span>历史记录</span>
         </el-menu-item>
-        <el-menu-item index="/visualization">
+        <el-menu-item index="/dashboard/visualization">
           <el-icon><PieChart /></el-icon>
           <span>数据可视化</span>
         </el-menu-item>
